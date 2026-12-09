@@ -104,7 +104,6 @@ export default function App() {
         <section className="panel login-panel">
           <p className="eyebrow">ROZCESTNÍK · {appConfig.title}</p>
           <h1>Přihlášení</h1>
-          <p className="muted">Přihlaste se účtem pro školní aplikace.</p>
           <form onSubmit={handleSignIn}>
             <label htmlFor="email">E-mail</label>
             <input
